@@ -1,0 +1,20 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "deploying an app",
+  "keywords": [
+    "code",
+    "infidel"
+  ],
+  "license": "ISC",
+  "author": "yadav",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^4.21.2"
+  }
+}
